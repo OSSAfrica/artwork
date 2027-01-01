@@ -67,6 +67,8 @@ Primary Orange:
 ## Typography Guidelines
 
 ### Font Families
+For the font used in OSSAfrica videos, see [Video typography](typography/README.md).
+
 Define primary and secondary fonts:
 
 **Headlines & Titles:**
