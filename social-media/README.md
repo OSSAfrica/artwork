@@ -70,9 +70,11 @@ social-media/
 ├── facebook/
 │   ├── covers/
 │   └── posts/
-└── instagram/
-    ├── posts/
-    └── stories/
+├── instagram/
+│   ├── posts/
+│   └── stories/
+└── youtube/
+    └── channel-art/
 ```
 
 ## File Naming Convention
